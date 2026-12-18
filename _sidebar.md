@@ -17,3 +17,6 @@
   - [Overview](growing-your-guide/README.md)
   - [Blogging Alongside Your Guide](growing-your-guide/blogging-alongside-your-guide.md)
   - [When to Move to Helios Open Reader](growing-your-guide/when-to-move-to-helios-open-reader.md)
+- **Docsify-This Template Info**
+  - [GitHub Repository](https://github.com/hibbitts-design/docsify-this-guide-site-image-cards)
+  - [ReadMe](https://github.com/hibbitts-design/docsify-this-guide-site-image-cards/blob/main/README.md)
